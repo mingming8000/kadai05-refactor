@@ -1,0 +1,56 @@
+{
+  "note": "アプリの固定データ（だれが開いても同じ・読むだけ）。画面は $.getJSON で、server.ts は fs で読む。数値のサンプルは画面確認用で、実際の値ではありません。",
+  "sectors33": [
+    "水産・農林業", "鉱業", "建設業", "食料品", "繊維製品", "パルプ・紙", "化学",
+    "医薬品", "石油・石炭製品", "ゴム製品", "ガラス・土石製品", "鉄鋼", "非鉄金属",
+    "金属製品", "機械", "電気機器", "輸送用機器", "精密機器", "その他製品",
+    "電気・ガス業", "陸運業", "海運業", "空運業", "倉庫・運輸関連業", "情報・通信業",
+    "卸売業", "小売業", "銀行業", "証券、商品先物取引業", "保険業", "その他金融業",
+    "不動産業", "サービス業"
+  ],
+  "links": [
+    { "name": "株探", "url": "https://kabutan.jp/stock/?code={code}" },
+    { "name": "株探ニュース", "url": "https://kabutan.jp/stock/news?code={code}" },
+    { "name": "四季報", "url": "https://shikiho.toyokeizai.net/stocks/{code}" },
+    { "name": "日経", "url": "https://www.nikkei.com/nkd/company/?scode={code}" },
+    { "name": "Yahoo!", "url": "https://finance.yahoo.co.jp/quote/{code}.T" },
+    { "name": "信用残の推移", "url": "https://finance.yahoo.co.jp/quote/{code}.T/history?styl=margin" },
+    { "name": "IRBANK 信用", "url": "https://irbank.net/{code}/margin" },
+    { "name": "バフェット・コード", "url": "https://www.buffett-code.com/company/{code}/" }
+  ],
+  "indices": [
+    { "id": "nk225", "name": "日経平均", "unit": "円", "digits": 2, "links": [
+      { "name": "株探", "url": "https://kabutan.jp/stock/?code=0000" },
+      { "name": "日経", "url": "https://indexes.nikkei.co.jp/nkave/index/profile?idx=nk225" },
+      { "name": "Yahoo!", "url": "https://finance.yahoo.co.jp/quote/998407.O" } ] },
+    { "id": "topix", "name": "TOPIX", "unit": "pt", "digits": 2, "links": [
+      { "name": "株探", "url": "https://kabutan.jp/stock/?code=0010" },
+      { "name": "JPX", "url": "https://www.jpx.co.jp/markets/indices/topix/index.html" },
+      { "name": "Yahoo!", "url": "https://finance.yahoo.co.jp/quote/998405.T" } ] },
+    { "id": "growth250", "name": "グロース250", "unit": "pt", "digits": 2, "links": [
+      { "name": "株探", "url": "https://kabutan.jp/stock/?code=0012" } ] },
+    { "id": "dji", "name": "NYダウ", "unit": "ドル", "digits": 2, "links": [
+      { "name": "Yahoo!", "url": "https://finance.yahoo.co.jp/quote/%5EDJI" } ] },
+    { "id": "spx", "name": "S&P500", "unit": "pt", "digits": 2, "links": [
+      { "name": "Yahoo!", "url": "https://finance.yahoo.co.jp/quote/%5EGSPC" } ] },
+    { "id": "usdjpy", "name": "ドル円", "unit": "円", "digits": 2, "links": [
+      { "name": "株探", "url": "https://kabutan.jp/stock/?code=0950" },
+      { "name": "Yahoo!", "url": "https://finance.yahoo.co.jp/quote/USDJPY=FX" } ] }
+  ],
+  "sampleStocks": [
+    { "code": "7203", "name": "トヨタ自動車", "sector33": "輸送用機器", "price": 3501, "eps": 357, "bps": 3212, "marginBuy": 5200000, "marginSell": 1800000,
+      "shares": 13000000000, "dividend": 95, "sales": 480000, "op": 48000, "equity": 360000, "assets": 930000 },
+    { "code": "6758", "name": "ソニーグループ", "sector33": "電気機器", "price": 3800, "eps": 190, "bps": 1350, "marginBuy": 4100000, "marginSell": 2600000,
+      "shares": 6000000000, "dividend": 25, "sales": 130000, "op": 13000, "equity": 85000, "assets": 380000 },
+    { "code": "8306", "name": "三菱UFJフィナンシャル・グループ", "sector33": "銀行業", "price": 2100, "eps": 165, "bps": 1600, "marginBuy": 9800000, "marginSell": 1200000,
+      "shares": 11800000000, "dividend": 70, "sales": null, "op": null, "equity": 190000, "assets": 4000000 }
+  ],
+  "sampleIndices": {
+    "nk225": [49500, 49820, 49610, 50120, 50380],
+    "topix": [3350, 3362, 3348, 3381, 3394],
+    "growth250": [760, 752, 748, 755, 749],
+    "dji": [47100, 47350, 47020, 47480, 47610],
+    "spx": [6750, 6790, 6760, 6820, 6845],
+    "usdjpy": [155.2, 155.8, 156.1, 155.6, 156.3]
+  }
+}
